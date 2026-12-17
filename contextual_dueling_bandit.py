@@ -90,7 +90,7 @@ class ContextualDuelingBanditEnv:
     def get_utility(self, X, Y):
         u_x = X @ self.theta_star
         u_y = Y @ self.zeta_star
-        return u_x + u_y
+        return u_x + u_y  # §3：完整效用把服务前和服务后两部分的线性贡献相加。
 
     def get_feedback(self, u_a, u_b):
         """
@@ -103,11 +103,11 @@ class ContextualDuelingBanditEnv:
         The two attacks therefore never co-occur on the same sample.
         """
         # Calculate True Outcome Prob
-        prob = 1 / (1 + np.exp(-(u_a - u_b)))
+        prob = 1 / (1 + np.exp(-(u_a - u_b)))  # §3：BTL 链接给出臂 a 战胜臂 b 的概率，下一行才采样二值标签。
         true_outcome = 1 if np.random.rand() < prob else 0
 
         # 1. Corruption first (it has priority over delay).
-        final_outcome = self.corruption_model.corrupt(true_outcome, u_a, u_b)
+        final_outcome = self.corruption_model.corrupt(true_outcome, u_a, u_b)  # §6.1：先执行有预算的翻转，遭篡改的标签按实验设定立即送达。
         is_corrupted = (final_outcome != true_outcome)
 
         # 2. Delay applies ONLY to uncorrupted outcomes; corrupted feedback is
@@ -242,9 +242,9 @@ class DuelingGLMLearner:
         # Alpha from Theorem (Weighting parameter): alpha = sqrt(d) / (C + D)
         # with d = d_x + d_y (= self.dim) and robustness scale D = max(sqrt(Lambda), mu*tau),
         # matching the paper. (No extra 1/sqrt(kappa) factor.)
-        D = max(np.sqrt(Lambda), mu_tau) if mu_tau > 0 else np.sqrt(Lambda)
+        D = max(np.sqrt(Lambda), mu_tau) if mu_tau > 0 else np.sqrt(Lambda)  # 引理 5.1：统一延迟尺度 D 取两种延迟上界中的较大值。
         denom = C + D
-        self.weight_alpha = np.sqrt(self.dim) / (denom + 1e-6)
+        self.weight_alpha = np.sqrt(self.dim) / (denom + 1e-6)  # 式 (8)：这里的 α 控制权重截断，分母加微量以免除零。不要与选臂系数混用。
         
         # V: Full history (for weighting)
         self.V = self.lambda_reg * np.eye(self.dim)
@@ -292,11 +292,11 @@ class DuelingGLMLearner:
         eye = np.eye(self.dim)
         for _ in range(max_iter):
             p = 1.0 / (1.0 + np.exp(-(Z @ theta)))      # g(<theta, dz>)
-            grad = lam * theta + Z.T @ (w * (p - o))    # estimating equation
+            grad = lam * theta + Z.T @ (w * (p - o))    # estimating equation  # 式 (3) 后的估计方程：只对已到达的偏好计算加权梯度，另加正则项。
             if np.linalg.norm(grad) < tol:
                 break
             s = w * p * (1.0 - p)
-            H = lam * eye + (Z * s[:, None]).T @ Z       # weighted Hessian
+            H = lam * eye + (Z * s[:, None]).T @ Z       # weighted Hessian  # 式 (3) 的数值求解：用加权 Hessian 做牛顿迭代。
             try:
                 step = np.linalg.solve(H, grad)
             except np.linalg.LinAlgError:
@@ -334,14 +334,14 @@ class DuelingGLMLearner:
 
     def get_features(self, X):
         Y_pred = self.predict_y(X)
-        return np.concatenate([X, Y_pred], axis=1)
+        return np.concatenate([X, Y_pred], axis=1)  # 算法 1 步骤 1：决策时只能拼接预测的服务后特征。
 
     def get_observed_delta(self, X, a_idx, b_idx, y_a_obs, y_b_obs):
         if self.e == 0:
             return X[a_idx] - X[b_idx]
         z_a = np.concatenate([X[a_idx], y_a_obs])
         z_b = np.concatenate([X[b_idx], y_b_obs])
-        return z_a - z_b
+        return z_a - z_b  # 式 (1)、(4)：选臂后用真实完整特征之差，不用预测值。
 
     def record_observed_features(self, X, a_idx, b_idx, y_a_obs, y_b_obs):
         """
@@ -351,15 +351,15 @@ class DuelingGLMLearner:
         V_t = V_{t-1} + kappa * omega_t * Delta z_t Delta z_t^T.
         """
         delta_z = self.get_observed_delta(X, a_idx, b_idx, y_a_obs, y_b_obs)
-        norm_V = np.sqrt(delta_z @ self.V_inv @ delta_z)
+        norm_V = np.sqrt(delta_z @ self.V_inv @ delta_z)  # 式 (4)：V 尚未写入本轮样本，故此处使用上一轮的逆矩阵。
 
         if norm_V < 1e-9:
             omega_t = 1.0
         else:
-            omega_t = min(1.0, self.weight_alpha / norm_V)
+            omega_t = min(1.0, self.weight_alpha / norm_V)  # 式 (4)：完整特征差的加权范数越大，单次比较的权重越小。
 
         outer = np.outer(delta_z, delta_z)
-        self.V += self.kappa * omega_t * outer
+        self.V += self.kappa * omega_t * outer  # 式 (1)：已观察到完整特征就更新 V，无须等待偏好。
 
         v_vec = np.sqrt(self.kappa * omega_t) * delta_z
         Av = self.V_inv @ v_vec
@@ -379,7 +379,7 @@ class DuelingGLMLearner:
         
         # 1. Champion a_t (Greedy)
         utilities = Z @ self.theta_hat
-        a_t = np.argmax(utilities)
+        a_t = np.argmax(utilities)  # 式 (5)：选出预测效用最高的首臂。
         z_a = Z[a_t]
         
         # 2. Challenger b_t using Full History V
@@ -387,7 +387,7 @@ class DuelingGLMLearner:
         mean_diff = Delta_Z_a @ self.theta_hat
         width_V = np.sqrt(np.sum((Delta_Z_a @ self.V_inv) * Delta_Z_a, axis=1))
         
-        scores_b = mean_diff + self.ucb_alpha * width_V
+        scores_b = mean_diff + self.ucb_alpha * width_V  # 式 (6)：减去首臂的固定效用不改变极大值位置。此实现的探索系数为常数。
         b_t = np.argmax(scores_b)
         
         # omega_t and V_t are updated only after post-serving contexts are
@@ -407,7 +407,7 @@ class DuelingGLMLearner:
         self.data_buffer_y.append(y_a_obs)
         self.data_buffer_x.append(X[b_idx])
         self.data_buffer_y.append(y_b_obs)
-        self.train_approximator(epochs=2)
+        self.train_approximator(epochs=2)  # 算法 1 步骤 4：直接用已服务的两个样本训练预测器，无须偏好标签。
 
     def update(self, X, a_idx, b_idx, outcome, y_a_obs, y_b_obs, omega_t):
         # Only the preference-outcome estimation (W, theta) is gated by feedback
@@ -422,7 +422,7 @@ class DuelingGLMLearner:
         # Weighted update for Observed History W (paper W̃_t, eq. (widetildeW));
         # kept for subclasses whose confidence width is built from W_inv.
         v_vec = np.sqrt(self.kappa * omega_t) * delta_z
-        self.W += self.kappa * omega_t * np.outer(delta_z, delta_z)
+        self.W += self.kappa * omega_t * np.outer(delta_z, delta_z)  # 式 (2)：仅在相应偏好到达后才把该比较计入 W。
 
         Aw = self.W_inv @ v_vec
         denom_w = 1 + np.dot(v_vec, Aw)
@@ -434,7 +434,7 @@ class DuelingGLMLearner:
         self.hist_dz.append(delta_z)
         self.hist_o.append(outcome)
         self.hist_w.append(omega_t)
-        self._solve_mle()
+        self._solve_mle()  # 式 (3)：对累计到达的样本重新求解，不把尚未到达的偏好当作负例。
 
 class BaselineDuelingGLMLearner:
     """
@@ -533,7 +533,7 @@ def run_simulation(env, learner, T, name="Learner"):
         # Unified feedback handling (Corruption vs Delay)
         outcome, delay = env.get_feedback(u_a, u_b)
 
-        arrival_time = t + delay
+        arrival_time = t + delay  # §3：比较 s 在 s+τ_s 到达，队列同时保存本轮的特征差和权重。
 
         feedback_queue.append({
             'arrival_time': arrival_time,
@@ -549,7 +549,7 @@ def run_simulation(env, learner, T, name="Learner"):
 
         pending_removals = []
         for i, item in enumerate(feedback_queue):
-            if item['arrival_time'] <= t:
+            if item['arrival_time'] <= t:  # 算法 1：仅取出已经到期的反馈，未到期的留待后续轮次。
                 # Hand the stored selection-time delta_z to the learner so the
                 # (delayed) preference update is consistent with selection.
                 learner.current_delta_z = item['delta_z']
@@ -571,7 +571,7 @@ def run_simulation(env, learner, T, name="Learner"):
         k_star = np.argmax(u_all)
         u_star = u_all[k_star]
         # Dueling instantaneous regret r_t = 1/2[(u* - u_a) + (u* - u_b)] (paper Eq.)
-        inst_regret = 0.5 * ((u_star - u_a) + (u_star - u_b))
+        inst_regret = 0.5 * ((u_star - u_a) + (u_star - u_b))  # §3：最佳臂与所选两臂的效用差取平均，累计值越低越好。
         
         cumulative_regret += inst_regret
         regrets.append(cumulative_regret) 
