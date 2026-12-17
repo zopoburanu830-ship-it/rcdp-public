@@ -103,9 +103,9 @@ def make_plan(topic, abstract="", model=None):
             facets = suggestions.copy()
     if not facets or not re.search("[a-zA-Z]{2}", facets[0]):
         raise ValueError("规则模式请提供英文题名、摘要或问题，中文问题请启用 --local")
-    if abstract:
-        # 摘要中的重复短语可补充短题名缺失的约束。
-        ab = words(abstract) if len(facets) < 5 else []
+    if abstract and len(facets) < 3:
+        # 只为短题名补充摘要短语，避免把公式中的变量当作新的研究方向。
+        ab = words(re.sub(r"\$[^$]*\$", " ", abstract))
         for pair, n in Counter(zip(ab, ab[1:])).most_common(10):
             if n > 1 and not terms(" ".join(pair)) <= terms(" ".join(facets)):
                 facets.append(" ".join(pair))

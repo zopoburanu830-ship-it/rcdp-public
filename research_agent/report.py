@@ -60,6 +60,8 @@ def markdown(data):
              f"- 问题候选为 {md(plan['problem'])}",
              f"- 方法候选为 {md(plan['method'])}（模型推断或待核实）",
              f"- 主题分解为 {md(' / '.join(plan['facets']))}", ""]
+    if data.get("abstract_source", "").startswith("https://"):
+        lines += [f"规划时使用[题名唯一匹配的目标摘要]({data['abstract_source']})。", ""]
     for row in data["rounds"]:
         lines += [f"### 第 {row['round']} 轮", ""]
         for action in row["actions"]:

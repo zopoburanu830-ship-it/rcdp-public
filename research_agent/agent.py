@@ -63,9 +63,10 @@ def rank(papers, facets):
             continue
         if len(other) == 1 and len(other[0]) >= 3 and len(other[0] & all_terms) < 2:
             continue
-        in_order = key_phrase in " ".join(stem(w) for w in words(paper.title))
+        title_sequence = " ".join(stem(w) for w in words(paper.title))
+        in_order = f" {key_phrase} " in f" {title_sequence} "
         score = (4 * len(overlap) + len(core & all_terms)
-                 + 6 * int(in_order) + min(3, len(paper.queries) - 1)
+                 + 6 * int(in_order) + min(3, max(0, len(paper.queries) - 1))
                  + sum(3 * len(f & title) + len(f & all_terms) for f in other)
                  + 3 * len(matched) + int(bool(paper.abstract)))
         ranked.append((score, paper, matched))
@@ -100,7 +101,7 @@ def next_queries(plan, ranked, gaps, tried):
         query = next((q for q in candidates if q not in tried), None)
         if query:
             options.append((query, f"补查 {gap}"))
-    options.extend((q, "候选量不足，改用备选检索式") for q in plan.queries)
+    options.extend((q, "尝试计划中的其他检索式") for q in plan.queries)
     options.extend([(suffix, "缩短核心短语"), (core[-1], "放宽检索")])
     chosen = {}
     for q, why in options:
@@ -118,8 +119,15 @@ def investigate(topic, abstract="", *, target_doi="", model=None, engine=None,
         raise ValueError("轮数须为 1–3，目标数与导出数为 1–100，单次条数为 1–50")
     if target_doi and not clean_doi(target_doi):
         raise ValueError("目标 DOI 格式不正确")
-    plan = make_plan(topic, abstract, model)
     tool = engine or OpenAlex()
+    abstract_source = "user" if abstract else ""
+    if not abstract and topic and model:
+        lookup = getattr(tool, "catalog", None)
+        if isinstance(lookup, list):
+            targets = [p for p, _ in lookup if normalize(p.title) == normalize(topic) and p.abstract]
+            if len(targets) == 1:
+                abstract, abstract_source = targets[0].abstract, targets[0].url
+    plan = make_plan(topic, abstract, model)
     library = Library(topic, target_doi)
     tried, trace = set(), []
     pending = {plan.queries[0]: "首轮检索"}
@@ -175,7 +183,8 @@ def investigate(topic, abstract="", *, target_doi="", model=None, engine=None,
             check["matched"] = confirm_proceedings([p for _, p, _ in selected], volume)
         except SearchError as exc:
             check["error"] = str(exc)
-    return dict(topic=topic, abstract=abstract, target_doi=target_doi, plan=asdict(plan),
+    return dict(topic=topic, abstract=abstract, abstract_source=abstract_source,
+                target_doi=target_doi, plan=asdict(plan),
                 settings=dict(rounds=rounds, goal=goal, limit=limit, per_query=per_query),
                 rounds=trace, pmlr=check, finished=now(), catalogs=getattr(tool, "sources", []),
                 errors=getattr(tool, "errors", []),

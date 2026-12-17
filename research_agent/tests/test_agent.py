@@ -3,7 +3,6 @@
 import csv
 from io import BytesIO
 import json
-from pathlib import Path
 import unittest
 from unittest.mock import Mock, patch
 from urllib.error import HTTPError, URLError
@@ -69,6 +68,16 @@ class Feedback(unittest.TestCase):
         plan = make_plan("Solar Power with Storage", model=provider)
         self.assertIn("storage solar power", plan.queries)
         provider.assert_called_once()
+
+    def test_planning_uses_unique_matching_abstract(self):
+        target = Paper("Graph learning", abstract="Graph learning.", url="https://example.org")
+        engine = Mock(catalog=[(target, set())], errors=[], sources=[])
+        engine.search.return_value = [target]
+        provider = Mock(return_value=(["f", "q", "m"], ["graph learning"]))
+        d = investigate(target.title, model=provider, engine=engine, rounds=1)
+        provider.assert_called_once_with(target.title, target.abstract)
+        self.assertEqual(d["abstract_source"], target.url)
+        self.assertFalse(d["results"])
 
     def test_feedback_uses_observed_titles(self):
         for token in ("sparse", "noisy"):
