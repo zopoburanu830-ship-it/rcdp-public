@@ -27,3 +27,11 @@ exps/
 
 # internal development notes
 CLAUDE.md
+
+# Research Agent
+.env
+.env.*
+!.env.example
+*.gguf
+/research_agent/runs/
+/local_models/
