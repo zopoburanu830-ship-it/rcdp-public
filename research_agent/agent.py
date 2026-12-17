@@ -134,7 +134,7 @@ def investigate(topic, abstract="", *, target_doi="", model=None, engine=None,
                 for paper in tool.search(query, per_query):
                     state = library.add(paper, query)
                     action["results"].append(dict(title=paper.title, id=paper.id,
-                                                  doi=paper.doi, state=state))
+                                                  doi=paper.doi, source=paper.source, state=state))
             except SearchError as exc:
                 failure = action["error"] = str(exc)
                 break
@@ -177,5 +177,6 @@ def investigate(topic, abstract="", *, target_doi="", model=None, engine=None,
             check["error"] = str(exc)
     return dict(topic=topic, abstract=abstract, target_doi=target_doi, plan=asdict(plan),
                 settings=dict(rounds=rounds, goal=goal, limit=limit, per_query=per_query),
-                rounds=trace, pmlr=check, finished=now(),
+                rounds=trace, pmlr=check, finished=now(), catalogs=getattr(tool, "sources", []),
+                errors=getattr(tool, "errors", []),
                 results=[dict(**asdict(p), score=s, matches=h) for s, p, h in selected])

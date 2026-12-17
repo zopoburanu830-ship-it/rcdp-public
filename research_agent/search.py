@@ -78,14 +78,14 @@ class Paper:
                    pdf=web_link(loc.get("pdf_url")))
 
 
-def fetch(url, *, opener=urlopen, sleep=time.sleep):
+def fetch(url, *, opener=urlopen, sleep=time.sleep, max_bytes=12_000_000):
     req = Request(url, headers={"User-Agent": "ResearchAgent/1.0 (academic metadata lookup)"})
     for attempt in range(2):
         try:
             with opener(req, timeout=20) as resp:
-                raw = resp.read(12_000_001)
-                if len(raw) > 12_000_000:
-                    raise SearchError("响应超过 12 MB")
+                raw = resp.read(max_bytes + 1)
+                if len(raw) > max_bytes:
+                    raise SearchError(f"响应超过 {max_bytes} 字节")
                 return raw.decode("utf-8")
         except HTTPError as exc:
             delay = (exc.headers or {}).get("Retry-After", "2")
