@@ -1,0 +1,202 @@
+{
+  "topic": "Deep Reinforcement Learning for Data Center Energy Management",
+  "target_doi": "",
+  "plan": {
+    "field": "Computer Science",
+    "problem": "Improving energy efficiency in data centers through reinforcement learning",
+    "method": "Unknown",
+    "facets": [
+      "deep reinforcement learning",
+      "data center energy management"
+    ],
+    "queries": [
+      "deep reinforcement learning data center energy",
+      "deep reinforcement learning data center energy management",
+      "energy management data centers reinforcement learning",
+      "optimizing data center energy usage reinforcement learning",
+      "deep reinforcement learning"
+    ],
+    "mode": "local-llm",
+    "model_suggestions": [
+      "deep reinforcement learning data center energy management",
+      "energy management data centers",
+      "optimizing data center energy usage"
+    ]
+  },
+  "settings": {
+    "rounds": 3,
+    "goal": 12,
+    "limit": 12,
+    "per_query": 20
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "actions": [
+        {
+          "time": "2026-12-17T09:56:48+00:00",
+          "query": "deep reinforcement learning data center energy",
+          "reason": "首轮检索",
+          "results": [
+            {
+              "title": "Safe and Optimal Data Center Energy Dispatch with Deep Reinforcement Learning",
+              "id": "https://doi.org/10.1109/icips67876.2025.11332136",
+              "doi": "10.1109/icips67876.2025.11332136",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Optimizing Energy Efficiency for Data Center via Parameterized Deep Reinforcement Learning",
+              "id": "https://doi.org/10.1109/tsc.2022.3184835",
+              "doi": "10.1109/tsc.2022.3184835",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Optimizing Data Center Energy Efficiency via Event-Driven Deep Reinforcement Learning",
+              "id": "https://doi.org/10.1109/tsc.2022.3157145",
+              "doi": "10.1109/tsc.2022.3157145",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Deep Reinforcement Learning for Economic Energy Scheduling in Data Center Microgrids",
+              "id": "https://doi.org/10.1109/pesgm40551.2019.8974083",
+              "doi": "10.1109/pesgm40551.2019.8974083",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Towards an energy-efficient Data Center Network based on deep reinforcement learning",
+              "id": "https://doi.org/10.1016/j.comnet.2022.108939",
+              "doi": "10.1016/j.comnet.2022.108939",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Cooperatively Improving Data Center Energy Efficiency Based on Multi-Agent Deep Reinforcement Learning",
+              "id": "https://doi.org/10.3390/en14082071",
+              "doi": "10.3390/en14082071",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Deep Reinforcement Learning for Cloud Resource Allocation and Energy-Efficient Data Center Operations",
+              "id": "https://doi.org/10.1109/iconica70605.2026.11736653",
+              "doi": "10.1109/iconica70605.2026.11736653",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Deep Reinforcement Learning based Data Placement optimization in Data Center Networks",
+              "id": "https://doi.org/10.1109/bigdata59044.2023.10386549",
+              "doi": "10.1109/bigdata59044.2023.10386549",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Parameterized deep reinforcement learning with hybrid action space for energy efficient data center networks",
+              "id": "https://doi.org/10.1016/j.comnet.2023.109989",
+              "doi": "10.1016/j.comnet.2023.109989",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Topology Design for Data Center Networks Using Deep Reinforcement Learning",
+              "id": "https://doi.org/10.1109/icoin56518.2023.10048955",
+              "doi": "10.1109/icoin56518.2023.10048955",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Adaptive Control of Data Center Cooling using Deep Reinforcement Learning",
+              "id": "https://doi.org/10.1109/acsosc56246.2022.00018",
+              "doi": "10.1109/acsosc56246.2022.00018",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Research on overall energy consumption optimization method for data center based on deep reinforcement learning",
+              "id": "https://doi.org/10.3233/jifs-223769",
+              "doi": "10.3233/jifs-223769",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "A Deep Reinforcement Learning Dispatch Method for Integrated Energy Systems Considering Data Center Computing-Power",
+              "id": "https://doi.org/10.3390/electronics15194363",
+              "doi": "10.3390/electronics15194363",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Adaptive Deep Reinforcement Learning for Efficient Task Scheduling in Green Energy Powered Cloud Data Center",
+              "id": "https://doi.org/10.1109/tsusc.2025.3591510",
+              "doi": "10.1109/tsusc.2025.3591510",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Deep Reinforcement Learning-Based Routing Optimization Algorithm for Edge Data Center",
+              "id": "https://doi.org/10.1109/iscc53001.2021.9631254",
+              "doi": "10.1109/iscc53001.2021.9631254",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Deep Reinforcement Learning for Tropical Air Free-cooled Data Center Control",
+              "id": "https://doi.org/10.1145/3439332",
+              "doi": "10.1145/3439332",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Transforming Cooling Optimization for Green Data Center via Deep Reinforcement Learning",
+              "id": "https://doi.org/10.1109/tcyb.2019.2927410",
+              "doi": "10.1109/tcyb.2019.2927410",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "A Deep Reinforcement Learning Based Cooling Control Approach for Data Center",
+              "id": "https://doi.org/10.1109/cac63892.2024.10865699",
+              "doi": "10.1109/cac63892.2024.10865699",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "A Deep Reinforcement Learning Framework for Optimizing Data Center Cooling Systems",
+              "id": "https://doi.org/10.1109/icpre67300.2025.11274074",
+              "doi": "10.1109/icpre67300.2025.11274074",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Method for evaluation on energy consumption of cloud computing data center based on deep reinforcement learning",
+              "id": "https://doi.org/10.1016/j.epsr.2022.107899",
+              "doi": "10.1016/j.epsr.2022.107899",
+              "source": "Crossref",
+              "state": "new"
+            }
+          ]
+        }
+      ],
+      "unique": 20,
+      "relevant": 20,
+      "coverage": {
+        "deep reinforcement learning": 20,
+        "data center energy management": 1
+      },
+      "gaps": [],
+      "next": {},
+      "decision": "数量与关键词覆盖达标"
+    }
+  ],
+  "pmlr": {},
+  "finished": "2026-12-17T09:56:54+00:00",
+  "catalogs": [],
+  "errors": [],
+  "engine": "crossref",
+  "model_file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "note": "公开版保留检索行动、题录、来源与决策。最终排序见 papers.csv。原始摘要与抽取结果保存在本地。"
+}

@@ -1,0 +1,838 @@
+{
+  "topic": "Robust Linear Dueling Bandits with Post-serving Context under Unknown Delays and Adversarial Corruptions",
+  "abstract_source": "https://proceedings.mlr.press/v306/oh26a.html",
+  "target_doi": "",
+  "plan": {
+    "field": "Machine Learning",
+    "problem": "Robust Linear Dueling Bandits",
+    "method": "RCDP-UCB",
+    "facets": [
+      "linear dueling bandits",
+      "post serving context",
+      "delays",
+      "adversarial corruptions"
+    ],
+    "queries": [
+      "linear dueling bandits",
+      "rcdp ucb algorithm linear dueling bandits",
+      "linear dueling bandits post serving context",
+      "adversarial corruption linear dueling bandits"
+    ],
+    "mode": "local-llm",
+    "model_suggestions": [
+      "rcdp ucb algorithm linear dueling bandits",
+      "linear dueling bandits post serving context",
+      "adversarial corruption linear dueling bandits"
+    ]
+  },
+  "settings": {
+    "rounds": 3,
+    "goal": 12,
+    "limit": 12,
+    "per_query": 20
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "actions": [
+        {
+          "time": "2026-12-17T09:59:06+00:00",
+          "query": "linear dueling bandits",
+          "reason": "首轮检索",
+          "results": [
+            {
+              "title": "Borda Regret Minimization for Generalized Linear Dueling Bandits",
+              "id": "https://proceedings.mlr.press/v235/wu24m.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Robust Linear Dueling Bandits with Post-serving Context under Unknown Delays and Adversarial Corruptions",
+              "id": "https://proceedings.mlr.press/v306/oh26a.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "target"
+            },
+            {
+              "title": "Stochastic Dueling Bandits with Adversarial Corruption",
+              "id": "https://proceedings.mlr.press/v132/agarwal21a.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Stochastic Top-$K$ Subset Bandits with Linear Space and Non-Linear Feedback",
+              "id": "https://proceedings.mlr.press/v132/agarwal21c.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Near-Optimal Regret in Linear MDPs with Aggregate Bandit Feedback",
+              "id": "https://proceedings.mlr.press/v235/cassel24a.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Testing the Feasibility of Linear Programs with Bandit Feedback",
+              "id": "https://proceedings.mlr.press/v235/gangrade24a.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Noise-Adaptive Confidence Sets for Linear Bandits and Application to Bayesian Optimization",
+              "id": "https://proceedings.mlr.press/v235/jun24a.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Feel-Good Thompson Sampling for Contextual Dueling Bandits",
+              "id": "https://proceedings.mlr.press/v235/li24co.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Causal Bandits: The Pareto Optimal Frontier of Adaptivity, a Reduction to Linear Bandits, and Limitations around Unknown Marginals",
+              "id": "https://proceedings.mlr.press/v235/liu24b.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "High-dimensional Linear Bandits with Knapsacks",
+              "id": "https://proceedings.mlr.press/v235/ma24p.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Optimal Batched Linear Bandits",
+              "id": "https://proceedings.mlr.press/v235/ren24a.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Geometric Resampling in Nearly Linear Time for Follow-the-Perturbed-Leader with Best-of-Both-Worlds Guarantee in Bandit Problems",
+              "id": "https://proceedings.mlr.press/v267/chen25ai.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Adaptive Sample Sharing for Multi Agent Linear Bandits",
+              "id": "https://proceedings.mlr.press/v267/cherkaoui25a.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Nearly Optimal Algorithms for Contextual Dueling Bandits from Adversarial Feedback",
+              "id": "https://proceedings.mlr.press/v267/di25a.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Feasible Action Search for Bandit Linear Programs via Thompson Sampling",
+              "id": "https://proceedings.mlr.press/v267/gangrade25a.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Leveraging Offline Data in Linear Latent Contextual Bandits",
+              "id": "https://proceedings.mlr.press/v267/kausik25a.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Linear Bandits with Partially Observable Features",
+              "id": "https://proceedings.mlr.press/v267/kim25af.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Instance-Optimal Pure Exploration for Linear Bandits on Continuous Arms",
+              "id": "https://proceedings.mlr.press/v267/takemori25a.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Online Clustering of Dueling Bandits",
+              "id": "https://proceedings.mlr.press/v267/wang25cs.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Fusing Reward and Dueling Feedback in Stochastic Bandits",
+              "id": "https://proceedings.mlr.press/v267/wang25eh.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Federated Linear Dueling Bandits",
+              "id": "https://doi.org/10.1609/aaai.v40i26.39361",
+              "doi": "10.1609/aaai.v40i26.39361",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Conversational Dueling Bandits in Generalized Linear Models",
+              "id": "https://doi.org/10.1145/3637528.3671892",
+              "doi": "10.1145/3637528.3671892",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Green Dueling Bandits",
+              "id": "https://doi.org/10.1109/icc45041.2023.10279518",
+              "doi": "10.1109/icc45041.2023.10279518",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Dueling Bandits: From Two-dueling to Multi-dueling",
+              "id": "https://doi.org/10.65109/ywct4176",
+              "doi": "10.65109/ywct4176",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Advancements in Dueling Bandits",
+              "id": "https://doi.org/10.24963/ijcai.2018/776",
+              "doi": "10.24963/ijcai.2018/776",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Dueling Bandits with Qualitative Feedback",
+              "id": "https://doi.org/10.1609/aaai.v33i01.33015549",
+              "doi": "10.1609/aaai.v33i01.33015549",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Human Preferences as Dueling Bandits",
+              "id": "https://doi.org/10.1145/3477495.3531991",
+              "doi": "10.1145/3477495.3531991",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "The K-armed dueling bandits problem",
+              "id": "https://doi.org/10.1016/j.jcss.2011.12.028",
+              "doi": "10.1016/j.jcss.2011.12.028",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Dueling bandits for online ranker evaluation",
+              "id": "https://doi.org/10.3990/1.9789036543026",
+              "doi": "10.3990/1.9789036543026",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Constrained Dueling Bandits for Edge Intelligence",
+              "id": "https://doi.org/10.1109/tnse.2024.3524362",
+              "doi": "10.1109/tnse.2024.3524362",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Tackling Biased Evaluators in Dueling Bandits",
+              "id": "https://doi.org/10.52202/085713-2520",
+              "doi": "10.52202/085713-2520",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Dueling bandits for online ranker evaluation",
+              "id": "https://doi.org/10.3990/1.9789036542876",
+              "doi": "10.3990/1.9789036542876",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "On Weak Regret Analysis for Dueling Bandits",
+              "id": "https://doi.org/10.52202/079017-1289",
+              "doi": "10.52202/079017-1289",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Adversarial Post-Action Attacks on Dueling Bandits",
+              "id": "https://doi.org/10.1109/ieeeconf67917.2025.11443548",
+              "doi": "10.1109/ieeeconf67917.2025.11443548",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Identification of the Strongest Die in Dueling Bandits",
+              "id": "https://doi.org/10.1587/transfun.2024eap1078",
+              "doi": "10.1587/transfun.2024eap1078",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Dueling Bandits with Constant Regret Bound Using Causal Intervention",
+              "id": "https://doi.org/10.1109/eiecc64539.2024.10929516",
+              "doi": "10.1109/eiecc64539.2024.10929516",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Non-stationary Dueling Bandits for Online Learning to Rank",
+              "id": "https://doi.org/10.1007/978-3-031-25198-6_13",
+              "doi": "10.1007/978-3-031-25198-6_13",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Stochastic Linear Bandits",
+              "id": "https://doi.org/10.1017/9781108571401.025",
+              "doi": "10.1017/9781108571401.025",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "SAFE LINEAR BANDITS",
+              "id": "https://doi.org/10.1109/ciss50987.2021.9400288",
+              "doi": "10.1109/ciss50987.2021.9400288",
+              "source": "Crossref",
+              "state": "new"
+            }
+          ]
+        }
+      ],
+      "unique": 37,
+      "relevant": 37,
+      "coverage": {
+        "linear dueling bandits": 5,
+        "post serving context": 0,
+        "delays": 0,
+        "adversarial corruptions": 1
+      },
+      "gaps": [
+        "post serving context",
+        "delays"
+      ],
+      "next": {
+        "contextual dueling bandits": "2 次题名搭配",
+        "linear dueling bandits post serving context": "补查 post serving context"
+      },
+      "decision": "继续检索"
+    },
+    {
+      "round": 2,
+      "actions": [
+        {
+          "time": "2026-12-17T09:59:13+00:00",
+          "query": "contextual dueling bandits",
+          "reason": "2 次题名搭配",
+          "results": [
+            {
+              "title": "Feel-Good Thompson Sampling for Contextual Dueling Bandits",
+              "id": "https://proceedings.mlr.press/v235/li24co.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "duplicate"
+            },
+            {
+              "title": "Nearly Optimal Algorithms for Contextual Dueling Bandits from Adversarial Feedback",
+              "id": "https://proceedings.mlr.press/v267/di25a.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "duplicate"
+            },
+            {
+              "title": "Stochastic Dueling Bandits with Adversarial Corruption",
+              "id": "https://proceedings.mlr.press/v132/agarwal21a.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "duplicate"
+            },
+            {
+              "title": "$\\mathttVITS$ : Variational Inference Thompson Sampling for contextual bandits",
+              "id": "https://proceedings.mlr.press/v235/clavier24a.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "A Contextual Combinatorial Bandit Approach to Negotiation",
+              "id": "https://proceedings.mlr.press/v235/li24az.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Fast and Sample Efficient Multi-Task Representation Learning in Stochastic Contextual Bandits",
+              "id": "https://proceedings.mlr.press/v235/lin24o.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Borda Regret Minimization for Generalized Linear Dueling Bandits",
+              "id": "https://proceedings.mlr.press/v235/wu24m.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "duplicate"
+            },
+            {
+              "title": "Efficient Contextual Bandits with Uninformed Feedback Graphs",
+              "id": "https://proceedings.mlr.press/v235/zhang24ce.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Triple-Optimistic Learning for Stochastic Contextual Bandits with General Constraints",
+              "id": "https://proceedings.mlr.press/v267/guo25v.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "PAK-UCB Contextual Bandit: An Online Learning Approach to Prompt-Aware Selection of Generative Models and LLMs",
+              "id": "https://proceedings.mlr.press/v267/hu25m.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "High Probability Bound for Cross-Learning Contextual Bandits with Unknown Context Distributions",
+              "id": "https://proceedings.mlr.press/v267/huang25l.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Leveraging Offline Data in Linear Latent Contextual Bandits",
+              "id": "https://proceedings.mlr.press/v267/kausik25a.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "duplicate"
+            },
+            {
+              "title": "Online Clustering of Dueling Bandits",
+              "id": "https://proceedings.mlr.press/v267/wang25cs.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "duplicate"
+            },
+            {
+              "title": "Fusing Reward and Dueling Feedback in Stochastic Bandits",
+              "id": "https://proceedings.mlr.press/v267/wang25eh.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "duplicate"
+            },
+            {
+              "title": "Linear Contextual Bandits With Interference",
+              "id": "https://proceedings.mlr.press/v267/xu25v.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Catoni Contextual Bandits are Robust to Heavy-tailed Rewards",
+              "id": "https://proceedings.mlr.press/v267/ye25e.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Contextual Linear Bandits with Delay as Payoff",
+              "id": "https://proceedings.mlr.press/v267/zhang25ca.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Contextual Bandits for Unbounded Context Distributions",
+              "id": "https://proceedings.mlr.press/v267/zhao25k.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "A Causal Decomposition Approach for Fair Contextual Multi-Armed Bandits",
+              "id": "https://proceedings.mlr.press/v306/chen26ef.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "The Cost of Information: Phase Transitions in Contextual Bandits with Paid Observations",
+              "id": "https://proceedings.mlr.press/v306/gong26i.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Green Dueling Bandits",
+              "id": "https://doi.org/10.1109/icc45041.2023.10279518",
+              "doi": "10.1109/icc45041.2023.10279518",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Dueling Bandits: From Two-dueling to Multi-dueling",
+              "id": "https://doi.org/10.65109/ywct4176",
+              "doi": "10.65109/ywct4176",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Federated Linear Dueling Bandits",
+              "id": "https://doi.org/10.1609/aaai.v40i26.39361",
+              "doi": "10.1609/aaai.v40i26.39361",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Advancements in Dueling Bandits",
+              "id": "https://doi.org/10.24963/ijcai.2018/776",
+              "doi": "10.24963/ijcai.2018/776",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Dueling Bandits with Qualitative Feedback",
+              "id": "https://doi.org/10.1609/aaai.v33i01.33015549",
+              "doi": "10.1609/aaai.v33i01.33015549",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Human Preferences as Dueling Bandits",
+              "id": "https://doi.org/10.1145/3477495.3531991",
+              "doi": "10.1145/3477495.3531991",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Efficient and Near-Optimal Algorithm for Contextual Dueling Bandits with Offline Regression Oracles",
+              "id": "https://doi.org/10.52202/085713-4872",
+              "doi": "10.52202/085713-4872",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Contextual Bandits",
+              "id": "https://doi.org/10.1017/9781108571401.024",
+              "doi": "10.1017/9781108571401.024",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Contextual Bandits",
+              "id": "https://doi.org/10.1017/9781009093057.018",
+              "doi": "10.1017/9781009093057.018",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "The K-armed dueling bandits problem",
+              "id": "https://doi.org/10.1016/j.jcss.2011.12.028",
+              "doi": "10.1016/j.jcss.2011.12.028",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Dueling bandits for online ranker evaluation",
+              "id": "https://doi.org/10.3990/1.9789036543026",
+              "doi": "10.3990/1.9789036543026",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Constrained Dueling Bandits for Edge Intelligence",
+              "id": "https://doi.org/10.1109/tnse.2024.3524362",
+              "doi": "10.1109/tnse.2024.3524362",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Tackling Biased Evaluators in Dueling Bandits",
+              "id": "https://doi.org/10.52202/085713-2520",
+              "doi": "10.52202/085713-2520",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Dueling bandits for online ranker evaluation",
+              "id": "https://doi.org/10.3990/1.9789036542876",
+              "doi": "10.3990/1.9789036542876",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Remote Contextual Bandits",
+              "id": "https://doi.org/10.1109/isit50566.2022.9834399",
+              "doi": "10.1109/isit50566.2022.9834399",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "On Weak Regret Analysis for Dueling Bandits",
+              "id": "https://doi.org/10.52202/079017-1289",
+              "doi": "10.52202/079017-1289",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Conversational Dueling Bandits in Generalized Linear Models",
+              "id": "https://doi.org/10.1145/3637528.3671892",
+              "doi": "10.1145/3637528.3671892",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Adversarial Post-Action Attacks on Dueling Bandits",
+              "id": "https://doi.org/10.1109/ieeeconf67917.2025.11443548",
+              "doi": "10.1109/ieeeconf67917.2025.11443548",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Balanced Linear Contextual Bandits",
+              "id": "https://doi.org/10.1609/aaai.v33i01.33013445",
+              "doi": "10.1609/aaai.v33i01.33013445",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Contextual combinatorial conservative bandits",
+              "id": "https://doi.org/10.1016/j.tcs.2026.115966",
+              "doi": "10.1016/j.tcs.2026.115966",
+              "source": "Crossref",
+              "state": "new"
+            }
+          ]
+        },
+        {
+          "time": "2026-12-17T09:59:17+00:00",
+          "query": "linear dueling bandits post serving context",
+          "reason": "补查 post serving context",
+          "results": [
+            {
+              "title": "Robust Linear Dueling Bandits with Post-serving Context under Unknown Delays and Adversarial Corruptions",
+              "id": "https://proceedings.mlr.press/v306/oh26a.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "target"
+            },
+            {
+              "title": "Borda Regret Minimization for Generalized Linear Dueling Bandits",
+              "id": "https://proceedings.mlr.press/v235/wu24m.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "duplicate"
+            },
+            {
+              "title": "On-the-Fly Adaptive Distillation of Transformer to Dual-State Linear Attention for Long-Context LLM Serving",
+              "id": "https://proceedings.mlr.press/v267/ro25a.html",
+              "doi": "",
+              "source": "PMLR",
+              "state": "new"
+            },
+            {
+              "title": "Federated Linear Dueling Bandits",
+              "id": "https://doi.org/10.1609/aaai.v40i26.39361",
+              "doi": "10.1609/aaai.v40i26.39361",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Conversational Dueling Bandits in Generalized Linear Models",
+              "id": "https://doi.org/10.1145/3637528.3671892",
+              "doi": "10.1145/3637528.3671892",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Adversarial Post-Action Attacks on Dueling Bandits",
+              "id": "https://doi.org/10.1109/ieeeconf67917.2025.11443548",
+              "doi": "10.1109/ieeeconf67917.2025.11443548",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Green Dueling Bandits",
+              "id": "https://doi.org/10.1109/icc45041.2023.10279518",
+              "doi": "10.1109/icc45041.2023.10279518",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Dueling Bandits: From Two-dueling to Multi-dueling",
+              "id": "https://doi.org/10.65109/ywct4176",
+              "doi": "10.65109/ywct4176",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Advancements in Dueling Bandits",
+              "id": "https://doi.org/10.24963/ijcai.2018/776",
+              "doi": "10.24963/ijcai.2018/776",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Beyond Numeric Rewards: In-Context Dueling Bandits with LLM Agents",
+              "id": "https://doi.org/10.18653/v1/2025.findings-acl.519",
+              "doi": "10.18653/v1/2025.findings-acl.519",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Dueling Bandits with Qualitative Feedback",
+              "id": "https://doi.org/10.1609/aaai.v33i01.33015549",
+              "doi": "10.1609/aaai.v33i01.33015549",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Human Preferences as Dueling Bandits",
+              "id": "https://doi.org/10.1145/3477495.3531991",
+              "doi": "10.1145/3477495.3531991",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "The K-armed dueling bandits problem",
+              "id": "https://doi.org/10.1016/j.jcss.2011.12.028",
+              "doi": "10.1016/j.jcss.2011.12.028",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Dueling bandits for online ranker evaluation",
+              "id": "https://doi.org/10.3990/1.9789036543026",
+              "doi": "10.3990/1.9789036543026",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Constrained Dueling Bandits for Edge Intelligence",
+              "id": "https://doi.org/10.1109/tnse.2024.3524362",
+              "doi": "10.1109/tnse.2024.3524362",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Tackling Biased Evaluators in Dueling Bandits",
+              "id": "https://doi.org/10.52202/085713-2520",
+              "doi": "10.52202/085713-2520",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Dueling bandits for online ranker evaluation",
+              "id": "https://doi.org/10.3990/1.9789036542876",
+              "doi": "10.3990/1.9789036542876",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "On Weak Regret Analysis for Dueling Bandits",
+              "id": "https://doi.org/10.52202/079017-1289",
+              "doi": "10.52202/079017-1289",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Double-Linear Thompson Sampling for Context-Attentive Bandits",
+              "id": "https://doi.org/10.1109/icassp39728.2021.9413882",
+              "doi": "10.1109/icassp39728.2021.9413882",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Follow-ups Also Matter: Improving Contextual Bandits via Post-serving Contexts",
+              "id": "https://doi.org/10.52202/075280-0562",
+              "doi": "10.52202/075280-0562",
+              "source": "Crossref",
+              "state": "new"
+            },
+            {
+              "title": "Identification of the Strongest Die in Dueling Bandits",
+              "id": "https://doi.org/10.1587/transfun.2024eap1078",
+              "doi": "10.1587/transfun.2024eap1078",
+              "source": "Crossref",
+              "state": "duplicate"
+            },
+            {
+              "title": "Context Enhancement for Linear Contextual Multi-Armed Bandits",
+              "id": "https://doi.org/10.1109/ictai.2018.00161",
+              "doi": "10.1109/ictai.2018.00161",
+              "source": "Crossref",
+              "state": "new"
+            }
+          ]
+        }
+      ],
+      "unique": 60,
+      "relevant": 45,
+      "coverage": {
+        "linear dueling bandits": 5,
+        "post serving context": 1,
+        "delays": 1,
+        "adversarial corruptions": 1
+      },
+      "gaps": [],
+      "next": {},
+      "decision": "数量与关键词覆盖达标"
+    }
+  ],
+  "pmlr": {},
+  "finished": "2026-12-17T09:59:24+00:00",
+  "catalogs": [
+    {
+      "url": "https://proceedings.mlr.press/v132/assets/bib/bibliography.bib",
+      "records": 47,
+      "cached": true,
+      "read_time": "2026-12-17T09:59:00.591050+00:00",
+      "sha256": "f82c7b6edbce2ae4e5e066862b6fa18984c571dd56d01807b2983b079675017d"
+    },
+    {
+      "url": "https://proceedings.mlr.press/v235/assets/bib/bibliography.bib",
+      "records": 2610,
+      "cached": true,
+      "read_time": "2026-12-17T09:59:00.663466+00:00",
+      "sha256": "1763a8ce9a1246a46306ab9150fea59ab26696e09df568d08843163019b6de00"
+    },
+    {
+      "url": "https://proceedings.mlr.press/v267/assets/bib/bibliography.bib",
+      "records": 3330,
+      "cached": true,
+      "read_time": "2026-12-17T09:59:00.776723+00:00",
+      "sha256": "b34479b82aaf9da879063fcd97df5e24e5bbde77e7e24a9e099b07265d05b218"
+    },
+    {
+      "url": "https://proceedings.mlr.press/v306/assets/bib/bibliography.bib",
+      "records": 6552,
+      "cached": true,
+      "read_time": "2026-12-17T09:59:00.969267+00:00",
+      "sha256": "fa1253107243ca91d1d8f0e78fab04f7c79dc1a663be84b5ddc86944fc1e2542"
+    }
+  ],
+  "errors": [],
+  "engine": "mixed",
+  "model_file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "note": "公开版保留检索行动、题录、来源与决策。最终排序见 papers.csv。原始摘要与抽取结果保存在本地。"
+}
