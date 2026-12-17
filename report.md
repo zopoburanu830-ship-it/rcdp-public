@@ -1,5 +1,7 @@
 # RCDP-UCB 论文解读与实验复现
 
+[下载 Word 报告](course/RCDP-UCB-report.docx)　·　[下载答辩 PPT](course/RCDP-UCB-slides.pptx)
+
 《人工智能开源软件开发与管理》课程报告 · [正式论文](https://proceedings.mlr.press/v306/oh26a.html) · [作者代码](https://github.com/youngmin0oh/rcdp-public) · [实验数据](course/data) · [文献检索 Agent](research_agent/README.md)
 
 **摘要**　复现图 2(e)、2(f) 后，第 2,000 轮的平均累计遗憾相对最佳对照 ColSTIM+PS 在策略性延迟和随机延迟下分别降低 46.54% 和 45.96%。 这两组实验均采用绝对值映射，五种方法都学习服务后特征。
