@@ -166,3 +166,11 @@ Released under the MIT License — see [`LICENSE`](LICENSE).
 <p align="center">
   ⭐ <b>If this code or paper is useful to your research, please consider starring the repo and citing the paper.</b> ⭐
 </p>
+
+---
+
+## 课程扩展 · Research Agent
+
+[运行说明](research_agent/README.md) · [选题核验](docs/project_selection.md) · [设计与反馈](docs/agent_design.md) · [真实检索记录和文献对照](research_agent/examples/README.md) · [开发记录](docs/development_log.md)
+
+在项目根目录运行 `python -m research_agent --demo`。配置本地 Qwen 后加 `--local`。独立的检索工具不会执行上游实验。
