@@ -33,10 +33,14 @@ def analyze(paper, facets):
                 return sentence[:380] + ("…" if len(sentence) > 380 else "")
         return ""
 
-    problem = excerpt(r"\b(study|consider|problem|investigate|challenge|address|focus on)\b")
-    method = excerpt(r"\b(propose|introduce|develop|algorithm|method|framework|approach|present)\b")
-    result = excerpt(r"\b(show|achieve\w*|prove|demonstrate|outperform\w*|establish|guarantee\w*|results?|bound\w*)\b")
+    # 优先作者自己陈述的技术动作，避免把泛指前文的 approach/results 当作本文方法或贡献。
     limitation = excerpt(r"\b(future work|remains? open|open question|unresolved)\b")
+    problem = excerpt(r"\bwe (?:study|consider|investigate|address|focus on)\b")
+    method = excerpt(r"\b(?:we|this paper) (?:\w+ )?(?:propose|introduce|develop|present|design|use|apply)\w*\b")
+    result = excerpt(r"\b(show|achieve\w*|prove|demonstrate|outperform\w*|establish|guarantee\w*|obtain|attain)\b")
+    problem = problem or excerpt(r"\b(problem|challenge|consider|investigate|address|focus on)\b")
+    method = method or excerpt(r"\b(propose|introduce|develop|based on|our algorithm|our method)\b")
+    result = result or excerpt(r"\b(regret bound\w*|results (show|indicate)|experiments show)\b")
     topic_terms = terms(" ".join(facets))
     shared = sorted(topic_terms & terms(paper["title"]))
     distinct = sorted(terms(paper["title"]) - topic_terms)

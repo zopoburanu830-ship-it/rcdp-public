@@ -46,6 +46,12 @@ class Metadata(unittest.TestCase):
         self.assertEqual(library.papers[0].queries, ["a", "b", "c"])
         self.assertEqual(len(library.papers), 1)
 
+    def test_method_not_background(self):
+        p = Paper("Topic", abstract="This approach has limitations. We propose method A. We prove a bound.")
+        a = analyze(p.__dict__ | {"matches": []}, ["topic"])
+        self.assertEqual(a["method"], "We propose method A.")
+        self.assertEqual(a["contribution"], "We prove a bound.")
+
     def test_relevance(self):
         order = rank([Paper("Coffee prices"), Paper("Graph neural networks"),
                       Paper("Neural networks for vision")], ["graph neural networks"])
